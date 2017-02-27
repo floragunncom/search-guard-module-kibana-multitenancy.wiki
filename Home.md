@@ -1,11 +1,11 @@
 # Download
-* Download for Search Guard 2 and Elasticsearch --comming soon-
+* Download for Search Guard 2 and Elasticsearch --coming soon--
 
-* Download for Search Guard 2 and Elasticsearch 2.4.x --comming soon-
+* Download for Search Guard 2 and Elasticsearch 2.4.x --coming soon--
 
-* Download for Search Guard 5 and Elasticsearch 5.0.x --comming soon-
+* Download for Search Guard 5 and Elasticsearch 5.0.x --coming soon--
 
-* Download for Search Guard 5 and Elasticsearch 5.1.x --comming soon-
+* Download for Search Guard 5 and Elasticsearch 5.1.x --coming soon--
 
 * [Download for Search Guard 5 and Elasticsearch 5.2.x]
 (https://oss.sonatype.org/content/repositories/releases/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.2-1-beta1/dlic-search-guard-module-kibana-multitenancy-5.2-1-beta1-jar-with-dependencies.jar)
