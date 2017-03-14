@@ -12,9 +12,9 @@
 * Download for Search Guard 5 and Elasticsearch 5.1.x --coming soon--
 
 * [Download for Search Guard 5 and Elasticsearch 5.2.x]
-(https://oss.sonatype.org/content/repositories/releases/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.2-1-beta1/dlic-search-guard-module-kibana-multitenancy-5.2-1-beta1-jar-with-dependencies.jar)
+(https://oss.sonatype.org/service/local/staging/deploy/maven2/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.2-1-beta2/dlic-search-guard-module-kibana-multitenancy-5.2-1-beta2-jar-with-dependencies.jar)
 
-**You need [Search Guard v11-mtbeta2 ](http://) for multitenancy support !** 
+**You need [Search Guard v11-mtbeta2 ](https://oss.sonatype.org/service/local/staging/deploy/maven2/com/floragunn/search-guard-5/5.2.2-11-mtbeta2/search-guard-5-5.2.2-11-mtbeta2.zip) for the above for multitenancy module !** 
 
 ## Installation
 * Copy the .jar file into the ``plugins/search-guard-2/`` or ``plugins/search-guard-5/`` on all nodes
