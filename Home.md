@@ -4,9 +4,9 @@
 
 ## Download beta-3 for Elasticsearch/Kibana 5.3.0
 
-[Search Guard, including multi-tenancy support](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/search-guard-5/5.3.x-HEAD-SNAPSHOT/search-guard-5-5.3.x-HEAD-20170405.211946-6.zip)
+[Search Guard, including multi-tenancy support](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/search-guard-5/5.3.x-HEAD-SNAPSHOT/search-guard-5-5.3.x-HEAD-20170413.181019-20.zip)
 
-[Search Guard multi-tenancy module beta-3](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.3-1-beta3-SNAPSHOT/dlic-search-guard-module-kibana-multitenancy-5.3-1-beta3-20170405.211301-2-jar-with-dependencies.jar)
+[Search Guard multi-tenancy module beta-3](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.3-1-beta3-SNAPSHOT/dlic-search-guard-module-kibana-multitenancy-5.3-1-beta3-20170412.221331-12-jar-with-dependencies.jar)
 
 [Search Guard Kibana plugin beta-3.1](https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.3.0-beta3.1/searchguard-kibana-5.3.0-beta3.1.zip)
 
