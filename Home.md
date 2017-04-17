@@ -10,6 +10,8 @@
 **Multitenancy works only with ES 5.0.2 and higher and Search Guard Version 12 or higher!**
 
 ## Installation
+* Make sure you run at least Elasticsearch 5.0.2
+* Make sure you have at least Search Guard 12 installed
 * Copy the .jar file into the ``plugins/search-guard-5/`` on all nodes
 * Restart all nodes
 
