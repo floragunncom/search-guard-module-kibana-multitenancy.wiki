@@ -1,26 +1,17 @@
-# Download beta-3
+# Download
+* [Download for Search Guard 5 and Elasticsearch 5.0.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.0-1)
 
-**Kibana multitenancy is beta software at the moment, do not use in production!**
+* [Download for Search Guard 5 and Elasticsearch 5.1.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.1-1)
 
-## Download beta-3 for Elasticsearch/Kibana 5.3.0
+* [Download for Search Guard 5 and Elasticsearch 5.2.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.2-1)
 
-[Search Guard, including multi-tenancy support](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/search-guard-5/5.3.x-HEAD-SNAPSHOT/search-guard-5-5.3.x-HEAD-20170413.181019-20.zip)
+* [Download for Search Guard 5 and Elasticsearch 5.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.3-1)
 
-[Search Guard multi-tenancy module beta-3](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.3-1-beta3-SNAPSHOT/dlic-search-guard-module-kibana-multitenancy-5.3-1-beta3-20170412.221331-12-jar-with-dependencies.jar)
-
-[Search Guard Kibana plugin beta-3.1](https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.3.0-beta3.1/searchguard-kibana-5.3.0-beta3.1.zip)
-
-## Download beta-3 for Elasticsearch/Kibana 5.2.2
-
-[Search Guard, including multi-tenancy support](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/search-guard-5/5.2.x-HEAD-SNAPSHOT/search-guard-5-5.2.x-HEAD-20170405.211548-3.zip)
-
-[Search Guard multi-tenancy module beta-3](https://oss.sonatype.org/content/repositories/snapshots/com/floragunn/dlic-search-guard-module-kibana-multitenancy/5.2-1-beta3-SNAPSHOT/dlic-search-guard-module-kibana-multitenancy-5.2-1-beta3-20170405.211221-1-jar-with-dependencies.jar)
-
-[Search Guard Kibana plugin beta-3.1](https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.2.2-beta3.1/searchguard-kibana-5.2.2-beta3.1.zip)
+**Multitenancy works only with ES 5.x and Search Guard Version 12 or higher!**
 
 ## Installation
+* Copy the .jar file into the ``plugins/search-guard-5/`` on all nodes
+* Restart all nodes
 
-* Detailed installation instructions can be found in the [multitenancy documentation](https://github.com/floragunncom/search-guard-docs/blob/master/multitenancy.md)
-
-## Documentation
-* [https://github.com/floragunncom/search-guard-docs/blob/master/multitenancy.md](https://github.com/floragunncom/search-guard-docs/blob/master/multitenancy.md)
+## Detailed Documentation
+* https://github.com/floragunncom/search-guard-docs/blob/master/multitenancy.md
