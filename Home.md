@@ -1,8 +1,8 @@
 # Download
 
-* [Download for Search Guard 5 and Elasticsearch 5.4.x/5.5.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.4-3)
+* [Download for Search Guard 5 and Elasticsearch 5.4.x/5.5.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.4-4)
 
-* [Download for Search Guard 5 and Elasticsearch 5.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.3-3)
+* [Download for Search Guard 5 and Elasticsearch 5.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.3-4)
 
 * [Download for Search Guard 5 and Elasticsearch 5.2.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.2-2)
 
