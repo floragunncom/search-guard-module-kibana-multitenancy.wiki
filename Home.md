@@ -2,7 +2,7 @@
 
 * For Elasticsearch 6 this module comes already bundled with Search Guard 6
 
-* [Download for Search Guard 5 and Elasticsearch 5.4.x/5.5.x/5.6.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.4-4)
+* [Download for Search Guard 5 and Elasticsearch 5.4.x/5.5.x/5.6.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.4-5)
 
 * [Download for Search Guard 5 and Elasticsearch 5.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-kibana-multitenancy&v=5.3-4)
 
